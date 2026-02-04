@@ -1,0 +1,21 @@
+{
+    "name": "lumina-ai",
+    "version": "1.0.0",
+    "description": "Premium AI SaaS Website",
+    "main": "index.html",
+    "scripts": {
+        "dev": "vite",
+        "build": "vite build",
+        "preview": "vite preview"
+    },
+    "keywords": [
+        "ai",
+        "saas",
+        "website"
+    ],
+    "author": "",
+    "license": "ISC",
+    "devDependencies": {
+        "vite": "^7.3.1"
+    }
+}
